@@ -24,7 +24,7 @@ public class ModEntities {
             () -> EntityType.Builder
                 .of(ArmoredZombie::new, MobCategory.MONSTER)
                 .sized(0.6F, 1.95F)
-                .build("armored_zombie")
+                .build("hce:armored_zombie")
         );
 
     public static final RegistryObject<EntityType<CryptKing»
@@ -33,6 +33,6 @@ public class ModEntities {
             () -> EntityType.Builder
                 .of(CryptKing::new, MobCategory.MONSTER)
                 .sized(1.2F, 3.0F)
-                .build("crypt_king")
+                .build("hce:crypt_king")
         );
 }
